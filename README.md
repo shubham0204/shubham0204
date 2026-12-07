@@ -65,6 +65,8 @@
 
 ## Blogs
 
+- [How Userspace CUDA Programs Communicate with NVIDIA GPUs on Linux](https://shubham0204.github.io/blogpost/programming/cuda-executable-ioctl)
+- [Building a Text Sentiment Classifier in Kotlin Multiplatform](https://medium.com/proandroiddev/building-a-text-sentiment-classifier-in-kotlin-multiplatform-987ee2da1717)
 - [Generating Java Data Structures With LLMs Like Apple’s Foundation Models Framework](https://medium.com/@equipintelligence/generating-java-data-structures-with-llms-like-apples-foundation-models-framework-bd161f6f1be0)
 - [Educational: Remote Code Execution With Buffer Overflow In C](https://shubham0204.github.io/blogpost/programming/rce-with-buffer-overflow)
 - [Explained: How Does L1 Regularization Perform Feature Selection?](https://towardsdatascience.com/explained-how-does-l1-regularization-perform-feature-selection/)
@@ -116,6 +118,8 @@
 
 ### Embedded Systems
 
+- [volatile keyword in C/C++](https://shubham0204.github.io/blogpost/programming/volatile-keyword)
+- [Building a gzip based text classifier for Raspberry Pi Pico 2W](https://shubham0204.github.io/blogpost/programming/gzip-text-classifier-rpipico)
 - [Setting up the programming environment for ESP32-C3 on macOS](https://shubham0204.github.io/blogpost/programming/esp32-c3-setup-macos)
 - [Setting up Rust for ESP32-C3 on macOS](https://shubham0204.github.io/blogpost/programming/esp32-c3-rust-macos)
 
